@@ -1,0 +1,14 @@
+[build]
+  # The client imports the @scamshield/shared workspace, whose compiled output
+  # (shared/dist) is not committed, so it must be built before the client.
+  command = "npm run build -w @scamshield/shared && npm run build -w @scamshield/client"
+  publish = "client/dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# The client uses BrowserRouter, so deep links like /modules/url must serve the SPA shell.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
