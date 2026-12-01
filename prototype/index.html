@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08111f">
+    <meta name="description" content="ScamShield AI helps you review suspicious messages and links with clear, privacy-conscious safety guidance.">
+    <title>ScamShield AI — Digital safety, made clearer</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#dashboard" aria-label="ScamShield AI home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M16 3 27 7v8c0 7.1-4.7 12.1-11 14-6.3-1.9-11-6.9-11-14V7l11-4Z"/><path d="m11 16 3.2 3.2L21.5 12"/></svg>
+          </span>
+          <span class="brand-copy"><strong>ScamShield</strong><small>PERSONAL SAFETY</small></span>
+        </a>
+
+        <div class="nav-caption">WORKSPACE</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#dashboard" data-page="dashboard"><span class="nav-icon">⌂</span><span data-i18n="navDashboard">Overview</span></a>
+          <a class="nav-link" href="#message" data-page="message"><span class="nav-icon">▤</span><span data-i18n="navMessage">Message checker</span></a>
+          <a class="nav-link" href="#url" data-page="url"><span class="nav-icon">↗</span><span data-i18n="navUrl">Link checker</span></a>
+          <a class="nav-link" href="#checkup" data-page="checkup"><span class="nav-icon">◉</span><span data-i18n="navCheckup">Safety checkup</span></a>
+          <a class="nav-link" href="#emergency" data-page="emergency"><span class="nav-icon">✳</span><span data-i18n="navEmergency">Fraud response</span></a>
+        </nav>
+
+        <div class="nav-caption nav-caption-spaced">YOUR SPACE</div>
+        <nav class="main-nav" aria-label="Personal resources">
+          <a class="nav-link" href="#history" data-page="history"><span class="nav-icon">◷</span><span data-i18n="navHistory">Analysis history</span><span class="nav-count" id="history-count">0</span></a>
+          <a class="nav-link" href="#safety" data-page="safety"><span class="nav-icon">♡</span><span data-i18n="navSafety">Safety centre</span></a>
+          <a class="nav-link" href="#about" data-page="about"><span class="nav-icon">ⓘ</span><span data-i18n="navAbout">About & limits</span></a>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="privacy-card">
+            <span class="privacy-icon">◈</span>
+            <div><strong data-i18n="privacyTitle">Your privacy matters</strong><p data-i18n="privacyText">Analysis runs here; your input isn't uploaded.</p></div>
+          </div>
+          <button class="profile-button" type="button" aria-label="ScamShield AI personal safety">
+            <span class="profile-avatar">S</span><span class="profile-label"><strong>ScamShield AI</strong><small data-i18n="personalSpace">Personal space</small></span><span class="profile-more">···</span>
+          </button>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb"><span data-i18n="workspace">Workspace</span><span class="crumb-slash">/</span><strong id="page-title">Overview</strong></div>
+          <div class="topbar-actions">
+            <span class="local-status"><i></i><span data-i18n="localOnly">Private · local only</span></span>
+            <label class="sr-only" for="language-select" data-i18n="chooseLanguage">Choose language</label>
+            <select id="language-select" class="language-select" aria-label="Choose language">
+              <option value="en">EN</option>
+              <option value="hi">हिं</option>
+              <option value="bn">বাং</option>
+            </select>
+          </div>
+        </header>
+        <div id="view" class="page-view" tabindex="-1"></div>
+        <footer class="footer"><span>© ScamShield AI</span><span data-i18n="footerDisclaimer">Awareness support, not a guarantee of fraud detection.</span></footer>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
